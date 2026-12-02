@@ -1,0 +1,681 @@
+{
+  "original_zip_sha256": "f53c41cfbc56ca2e881a366c15dc31541a3559e5d6c8b68ea4ac9dafda0f9822",
+  "aura_zip_sha256": "486388211c02cf3a4908662c38feff488a468cdf89a87a815cbe57348d618417",
+  "original_file_count": 105,
+  "aura_file_count": 109,
+  "original_assets": 19,
+  "asset_bytes_preserved": true,
+  "github_before_import": {
+    "default_branch": "main",
+    "empty": true,
+    "existing_working_files": 0
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "original_sha256": "b2cc815c63108dd2667ca97838e46b138886ddaa8564b3a143c7e60f48d8580a",
+      "aura_sha256": "b2cc815c63108dd2667ca97838e46b138886ddaa8564b3a143c7e60f48d8580a",
+      "status": "preserved"
+    },
+    {
+      "path": "README-AURA.md",
+      "original_sha256": null,
+      "aura_sha256": "3aceb1b37f3f9a2e3e5d0a1df9f03f3d92a89df1c81c6e77c75937c8685e9f4e",
+      "status": "preserved"
+    },
+    {
+      "path": "app/(site)/account/page.tsx",
+      "original_sha256": "eb591798da72458a712c9ccacfe98d6e7919020e60930124e6a7b58b397a6afa",
+      "aura_sha256": "eb591798da72458a712c9ccacfe98d6e7919020e60930124e6a7b58b397a6afa",
+      "status": "preserved"
+    },
+    {
+      "path": "app/(site)/account/sign-in/page.tsx",
+      "original_sha256": "8f404391976a72efe7c11b6ba8dd9ade2ccedf3488deca041755367afb630371",
+      "aura_sha256": "8f404391976a72efe7c11b6ba8dd9ade2ccedf3488deca041755367afb630371",
+      "status": "preserved"
+    },
+    {
+      "path": "app/(site)/concierge/page.tsx",
+      "original_sha256": "6e60eb8454fd4a37e84c6a03085a5ef62e49486dbb8e9bd44910b59b7f953980",
+      "aura_sha256": "7fd393926d10a6ef5192aed9ba75944e88dd8f1b0761537991a05c2ab872950c",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "app/(site)/contact/page.tsx",
+      "original_sha256": "04f637fe07f1b642bded092cb4f486805df3073e61ac97c25c84e73586ce8116",
+      "aura_sha256": "04f637fe07f1b642bded092cb4f486805df3073e61ac97c25c84e73586ce8116",
+      "status": "preserved"
+    },
+    {
+      "path": "app/(site)/experiences/[slug]/page.tsx",
+      "original_sha256": "5badd645aa6f0b3983bf78709a67487c43257c2700cff040046e5430c75effed",
+      "aura_sha256": "5badd645aa6f0b3983bf78709a67487c43257c2700cff040046e5430c75effed",
+      "status": "preserved"
+    },
+    {
+      "path": "app/(site)/experiences/page.tsx",
+      "original_sha256": "811ffda7ddf9ebc47a3ba1c02612085265d1f411408faf36a10238dc9f482356",
+      "aura_sha256": "811ffda7ddf9ebc47a3ba1c02612085265d1f411408faf36a10238dc9f482356",
+      "status": "preserved"
+    },
+    {
+      "path": "app/(site)/experiences/teepee-retreat/page.tsx",
+      "original_sha256": "b7307de778a4383556e599624076031289d3b2dd4b7f776fd141f1e7c70b0b34",
+      "aura_sha256": "b7307de778a4383556e599624076031289d3b2dd4b7f776fd141f1e7c70b0b34",
+      "status": "preserved"
+    },
+    {
+      "path": "app/(site)/layout.tsx",
+      "original_sha256": "c7a5bcab80898488d359abca13ccc6c87c4b85374653df21bee46d8f9d338db7",
+      "aura_sha256": "43fd2613c38051790e00bbf94266d3031115d3e3cbf483e69fdb62b949d15f97",
+      "status": "preserved"
+    },
+    {
+      "path": "app/(site)/legal/[doc]/page.tsx",
+      "original_sha256": "71889fb884a41b831df81204efcfd0b857f540f5b4140797dbc6775ff8454876",
+      "aura_sha256": "71889fb884a41b831df81204efcfd0b857f540f5b4140797dbc6775ff8454876",
+      "status": "preserved"
+    },
+    {
+      "path": "app/(site)/meat-shares/[slug]/page.tsx",
+      "original_sha256": "05a4b9af42b3a8ccb4383726e3ae88b07cc7186c896ba3171dff37af8f4aa623",
+      "aura_sha256": "05a4b9af42b3a8ccb4383726e3ae88b07cc7186c896ba3171dff37af8f4aa623",
+      "status": "preserved"
+    },
+    {
+      "path": "app/(site)/meat-shares/page.tsx",
+      "original_sha256": "759d48770b47f1155235de424e77dbfdada580bb07cd58be4078f8e3790713ca",
+      "aura_sha256": "759d48770b47f1155235de424e77dbfdada580bb07cd58be4078f8e3790713ca",
+      "status": "preserved"
+    },
+    {
+      "path": "app/(site)/page.tsx",
+      "original_sha256": "8af86eee6b13edc1580321f866be33ebcc575aba6c8877fdd67d0dd59fe6fc24",
+      "aura_sha256": "8af86eee6b13edc1580321f866be33ebcc575aba6c8877fdd67d0dd59fe6fc24",
+      "status": "preserved"
+    },
+    {
+      "path": "app/(site)/waiver/[slug]/page.tsx",
+      "original_sha256": "c16d133a6c42c7f4b47d348ca593ddeedbcfd6f3d3b73711601487402251d846",
+      "aura_sha256": "c16d133a6c42c7f4b47d348ca593ddeedbcfd6f3d3b73711601487402251d846",
+      "status": "preserved"
+    },
+    {
+      "path": "app/actions/account.ts",
+      "original_sha256": "d82774456dd8cb24c00919d94cbef764f1ae25360b32a5c74facb94e4b4af1d5",
+      "aura_sha256": "d82774456dd8cb24c00919d94cbef764f1ae25360b32a5c74facb94e4b4af1d5",
+      "status": "preserved"
+    },
+    {
+      "path": "app/actions/public.ts",
+      "original_sha256": "1d64ff9abc17f0de84c5edeeb9c7b3dc24bfb0dc9a2cb98a8d762133bd50807b",
+      "aura_sha256": "1d64ff9abc17f0de84c5edeeb9c7b3dc24bfb0dc9a2cb98a8d762133bd50807b",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "app/actions/teepee-admin.ts",
+      "original_sha256": "aa71989465c0188c4e33c4ebc05e90b7a61d3acbe25f0e50cc7820e06674fd14",
+      "aura_sha256": "aa71989465c0188c4e33c4ebc05e90b7a61d3acbe25f0e50cc7820e06674fd14",
+      "status": "preserved"
+    },
+    {
+      "path": "app/admin/[section]/page.tsx",
+      "original_sha256": "b707b105c7d6b9dbf2860b4f75434987b7bf3b374acbc42431370b3d064b96bb",
+      "aura_sha256": "b707b105c7d6b9dbf2860b4f75434987b7bf3b374acbc42431370b3d064b96bb",
+      "status": "preserved"
+    },
+    {
+      "path": "app/admin/layout.tsx",
+      "original_sha256": "636dc08e35be9cb2d13907b55df0ceb4453f3b4d869a9cb07b62078b8ea140be",
+      "aura_sha256": "636dc08e35be9cb2d13907b55df0ceb4453f3b4d869a9cb07b62078b8ea140be",
+      "status": "preserved"
+    },
+    {
+      "path": "app/admin/page.tsx",
+      "original_sha256": "d5899fd0c00d04b6ef13e1231e71fc87b7ec24c74001866dd936303852953a24",
+      "aura_sha256": "d5899fd0c00d04b6ef13e1231e71fc87b7ec24c74001866dd936303852953a24",
+      "status": "preserved"
+    },
+    {
+      "path": "app/admin/teepee-waitlist/export/route.ts",
+      "original_sha256": "25930b45c1907b69e2e4254f95c3e7b71778aa7c8c30e0b769439932ce0f8474",
+      "aura_sha256": "25930b45c1907b69e2e4254f95c3e7b71778aa7c8c30e0b769439932ce0f8474",
+      "status": "preserved"
+    },
+    {
+      "path": "app/admin/teepee-waitlist/page.tsx",
+      "original_sha256": "c9639c4a31943a5f271626c98426be1dc72ed460ba190b748623b255e976bc27",
+      "aura_sha256": "c9639c4a31943a5f271626c98426be1dc72ed460ba190b748623b255e976bc27",
+      "status": "preserved"
+    },
+    {
+      "path": "app/api/aura/intake/route.ts",
+      "original_sha256": null,
+      "aura_sha256": "d02f28c09b9a7563e94ecb4d52e6e6f24f88a23aa7f7cf8098f68bbafdb5cbf3",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "app/api/concierge/route.ts",
+      "original_sha256": "f270ea0f1217f0bcb0f7f1533e4ce1ca895f8f098fb5af7100f12ea5f2b5d2db",
+      "aura_sha256": "f270ea0f1217f0bcb0f7f1533e4ce1ca895f8f098fb5af7100f12ea5f2b5d2db",
+      "status": "preserved"
+    },
+    {
+      "path": "app/api/stripe/webhook/route.ts",
+      "original_sha256": "82885549f32bf0f740e3a40e8636277e0243a5c24e079fa8ee40425650aebac4",
+      "aura_sha256": "82885549f32bf0f740e3a40e8636277e0243a5c24e079fa8ee40425650aebac4",
+      "status": "preserved"
+    },
+    {
+      "path": "app/apple-icon.png",
+      "original_sha256": "9307349fcf7ad798fd7817085376a2777dcc7cf4a7485d4da15e20d162c41f71",
+      "aura_sha256": "9307349fcf7ad798fd7817085376a2777dcc7cf4a7485d4da15e20d162c41f71",
+      "status": "preserved"
+    },
+    {
+      "path": "app/auth/callback/route.ts",
+      "original_sha256": "74416245c7970b8fa93936083a625f98b8fdeac0e1522402fda5fbf21a6d8f06",
+      "aura_sha256": "74416245c7970b8fa93936083a625f98b8fdeac0e1522402fda5fbf21a6d8f06",
+      "status": "preserved"
+    },
+    {
+      "path": "app/globals.css",
+      "original_sha256": "0bd2a9926edbea3f0c2fab83a7f7650ffdca212437806376a03fc51ee0e055a8",
+      "aura_sha256": "0bd2a9926edbea3f0c2fab83a7f7650ffdca212437806376a03fc51ee0e055a8",
+      "status": "preserved"
+    },
+    {
+      "path": "app/icon.png",
+      "original_sha256": "e2d32e4a91031545309f2d9184d87ca09d83b5226825344c7e988107569a6315",
+      "aura_sha256": "e2d32e4a91031545309f2d9184d87ca09d83b5226825344c7e988107569a6315",
+      "status": "preserved"
+    },
+    {
+      "path": "app/layout.tsx",
+      "original_sha256": "6b7d7a6c1b07f31cf77b52c0c5bbfed578caaf5f045f7363fd5666e0d3a7de24",
+      "aura_sha256": "6b7d7a6c1b07f31cf77b52c0c5bbfed578caaf5f045f7363fd5666e0d3a7de24",
+      "status": "preserved"
+    },
+    {
+      "path": "app/manifest.ts",
+      "original_sha256": "21fd07cfb3f53dfeeddebaf692a74f69e106062d02e36322f103b9d0f68d7a18",
+      "aura_sha256": "21fd07cfb3f53dfeeddebaf692a74f69e106062d02e36322f103b9d0f68d7a18",
+      "status": "preserved"
+    },
+    {
+      "path": "app/robots.ts",
+      "original_sha256": "c03a495d1a76b9fbadd960d47b50db2e36e3cb656a920c1a706976208ab21f8d",
+      "aura_sha256": "c03a495d1a76b9fbadd960d47b50db2e36e3cb656a920c1a706976208ab21f8d",
+      "status": "preserved"
+    },
+    {
+      "path": "app/sitemap.ts",
+      "original_sha256": "92ed827859ba172d25ae118fe2859763b63362cf2230e28b1bff7dbcabb7c647",
+      "aura_sha256": "92ed827859ba172d25ae118fe2859763b63362cf2230e28b1bff7dbcabb7c647",
+      "status": "preserved"
+    },
+    {
+      "path": "components.json",
+      "original_sha256": "1301860ec7b710eaa7455957545ee4e756e361215cb29cc4cce2192eb47e45fb",
+      "aura_sha256": "1301860ec7b710eaa7455957545ee4e756e361215cb29cc4cce2192eb47e45fb",
+      "status": "preserved"
+    },
+    {
+      "path": "components/admin/admin-table.tsx",
+      "original_sha256": "fb1b8c30e61c74a27c932591fa3d08c63a0cdbb74bf2ab803a121aea70c91dc2",
+      "aura_sha256": "fb1b8c30e61c74a27c932591fa3d08c63a0cdbb74bf2ab803a121aea70c91dc2",
+      "status": "preserved"
+    },
+    {
+      "path": "components/brand/wordmark.tsx",
+      "original_sha256": "ab7830068d88ae89588a78596aa4baa1529f84ce9b955e898ceda5e880e58fa6",
+      "aura_sha256": "ab7830068d88ae89588a78596aa4baa1529f84ce9b955e898ceda5e880e58fa6",
+      "status": "preserved"
+    },
+    {
+      "path": "components/concierge/aura-intake.tsx",
+      "original_sha256": null,
+      "aura_sha256": "f112312c2c0061bedc5ff1e2d65995d56b941baa86c8a2d636e70de06b05de3f",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "components/concierge/concierge-chat.tsx",
+      "original_sha256": "ab1fde709df0133683177b6c5a7e8ed67e3480651947fc326979d674a83bae08",
+      "aura_sha256": "06c0ef4a298a0ea536218fc213287bd0b7c2f003ce702d2e87c23119b6025bb1",
+      "status": "preserved"
+    },
+    {
+      "path": "components/experiences/experience-card.tsx",
+      "original_sha256": "57f023f30ff02a440d323b71d2c7de4dff37073dbbcc187b30800ebe868c69e8",
+      "aura_sha256": "57f023f30ff02a440d323b71d2c7de4dff37073dbbcc187b30800ebe868c69e8",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "components/forms/auth-forms.tsx",
+      "original_sha256": "7d7ea0f2d658991f920a2f52f470251165f7070b96d4cd6efd2ad594d42ec3cf",
+      "aura_sha256": "7d7ea0f2d658991f920a2f52f470251165f7070b96d4cd6efd2ad594d42ec3cf",
+      "status": "preserved"
+    },
+    {
+      "path": "components/forms/booking-forms.tsx",
+      "original_sha256": "ba98914fbda7857bd0cdb1c5312793fa91143555b6d064fc37fd92995843babd",
+      "aura_sha256": "ba98914fbda7857bd0cdb1c5312793fa91143555b6d064fc37fd92995843babd",
+      "status": "preserved"
+    },
+    {
+      "path": "components/forms/contact-form.tsx",
+      "original_sha256": "5570ea6343ff81fed2433025e48a71443f2a9f174f0dc60ebfa3c798e0b77095",
+      "aura_sha256": "5570ea6343ff81fed2433025e48a71443f2a9f174f0dc60ebfa3c798e0b77095",
+      "status": "preserved"
+    },
+    {
+      "path": "components/forms/form-parts.tsx",
+      "original_sha256": "4c05180a66b4f3629db0cf0470b9bcc8f1ef52457fb5e155710d88c466e951b3",
+      "aura_sha256": "4c05180a66b4f3629db0cf0470b9bcc8f1ef52457fb5e155710d88c466e951b3",
+      "status": "preserved"
+    },
+    {
+      "path": "components/forms/newsletter-form.tsx",
+      "original_sha256": "8af153fa8641ef3b26f7b4ef4ea39081cd53b8279d61b3237d98bd8a99089391",
+      "aura_sha256": "8af153fa8641ef3b26f7b4ef4ea39081cd53b8279d61b3237d98bd8a99089391",
+      "status": "preserved"
+    },
+    {
+      "path": "components/forms/waiver-form.tsx",
+      "original_sha256": "6fd26a83ba5c360b637874ff4b7099a530fffb06e5146b6e13c47b4a3bebf48e",
+      "aura_sha256": "6fd26a83ba5c360b637874ff4b7099a530fffb06e5146b6e13c47b4a3bebf48e",
+      "status": "preserved"
+    },
+    {
+      "path": "components/home/hero.tsx",
+      "original_sha256": "df30cd991f3192a7f21e4dc2508a77930891f5387a49b8eb7f41c240fb736407",
+      "aura_sha256": "df30cd991f3192a7f21e4dc2508a77930891f5387a49b8eb7f41c240fb736407",
+      "status": "preserved"
+    },
+    {
+      "path": "components/home/sections.tsx",
+      "original_sha256": "d75e17475200fe245c03e2f05ba0469cef84db5b3903a28a08766210e47ff759",
+      "aura_sha256": "d75e17475200fe245c03e2f05ba0469cef84db5b3903a28a08766210e47ff759",
+      "status": "preserved"
+    },
+    {
+      "path": "components/meat/meat-card.tsx",
+      "original_sha256": "53322f035a676a84431b1714ee079539e1b8a0eb5412dbe7ae342bee1d1298e1",
+      "aura_sha256": "53322f035a676a84431b1714ee079539e1b8a0eb5412dbe7ae342bee1d1298e1",
+      "status": "preserved"
+    },
+    {
+      "path": "components/site/footer.tsx",
+      "original_sha256": "81d2f8af4828bf0cc916d2d936bfcb67799a4981db0f0f5a276072fed4fd5ced",
+      "aura_sha256": "81d2f8af4828bf0cc916d2d936bfcb67799a4981db0f0f5a276072fed4fd5ced",
+      "status": "preserved"
+    },
+    {
+      "path": "components/site/header.tsx",
+      "original_sha256": "7a165cda109486a060c2848f00f8c1ab15b2ecdb8c33a0f44146e3bd2105ca5c",
+      "aura_sha256": "7a165cda109486a060c2848f00f8c1ab15b2ecdb8c33a0f44146e3bd2105ca5c",
+      "status": "preserved"
+    },
+    {
+      "path": "components/site/notices.tsx",
+      "original_sha256": "7d340f8a974e478a7ff3b62fab0752a86bbd36724e7e646a7d14c225b2993a3c",
+      "aura_sha256": "7d340f8a974e478a7ff3b62fab0752a86bbd36724e7e646a7d14c225b2993a3c",
+      "status": "preserved"
+    },
+    {
+      "path": "components/site/page-intro.tsx",
+      "original_sha256": "f93288afabe85eab2b30200dc8f72649367606acbbecaa4e6c1a4789c384b610",
+      "aura_sha256": "f93288afabe85eab2b30200dc8f72649367606acbbecaa4e6c1a4789c384b610",
+      "status": "preserved"
+    },
+    {
+      "path": "components/site/section-heading.tsx",
+      "original_sha256": "be8325702089eb27c104b5de56863a895591c2b0d1a3b4d0123dc0921a832a26",
+      "aura_sha256": "be8325702089eb27c104b5de56863a895591c2b0d1a3b4d0123dc0921a832a26",
+      "status": "preserved"
+    },
+    {
+      "path": "components/teepee/launch-notice-form.tsx",
+      "original_sha256": "df395e603a57b686ac94d874cb91f21b619db8d2511bd8e9410379711e6bc7aa",
+      "aura_sha256": "df395e603a57b686ac94d874cb91f21b619db8d2511bd8e9410379711e6bc7aa",
+      "status": "preserved"
+    },
+    {
+      "path": "components/teepee/teepee-feature.tsx",
+      "original_sha256": "90d26d12f68351cedde5c7c7c8762607198c0595112947c2a845a7b313aaed71",
+      "aura_sha256": "90d26d12f68351cedde5c7c7c8762607198c0595112947c2a845a7b313aaed71",
+      "status": "preserved"
+    },
+    {
+      "path": "components/teepee/teepee-waitlist-form.tsx",
+      "original_sha256": "7a5a0b62096bed80aa0f8f540eedd9bc5182efbcbdcd57d67b844fd67cbe9859",
+      "aura_sha256": "7a5a0b62096bed80aa0f8f540eedd9bc5182efbcbdcd57d67b844fd67cbe9859",
+      "status": "preserved"
+    },
+    {
+      "path": "components/ui/badge.tsx",
+      "original_sha256": "d9fb280e266119c4b62a4c518e63152de27b094c68d3e5f8929d05bfb0c1bc6c",
+      "aura_sha256": "d9fb280e266119c4b62a4c518e63152de27b094c68d3e5f8929d05bfb0c1bc6c",
+      "status": "preserved"
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "original_sha256": "4e679215c9c8480ea8b876cf74d77c1225da544adaf6acba43634a434275a69d",
+      "aura_sha256": "4e679215c9c8480ea8b876cf74d77c1225da544adaf6acba43634a434275a69d",
+      "status": "preserved"
+    },
+    {
+      "path": "components/ui/checkbox.tsx",
+      "original_sha256": "d1b341a2b439da009e42388cde8a829adcf55ecb0d447449271aacad752e73ba",
+      "aura_sha256": "d1b341a2b439da009e42388cde8a829adcf55ecb0d447449271aacad752e73ba",
+      "status": "preserved"
+    },
+    {
+      "path": "components/ui/input.tsx",
+      "original_sha256": "dab990dfefa0ba78854ab6602ad074270dba9d7d1262184d9bfbb62bd990903b",
+      "aura_sha256": "dab990dfefa0ba78854ab6602ad074270dba9d7d1262184d9bfbb62bd990903b",
+      "status": "preserved"
+    },
+    {
+      "path": "components/ui/label.tsx",
+      "original_sha256": "b3b7b21d2877838fc73713df48a47248392de04a3b3fafa8961369f33ab14530",
+      "aura_sha256": "b3b7b21d2877838fc73713df48a47248392de04a3b3fafa8961369f33ab14530",
+      "status": "preserved"
+    },
+    {
+      "path": "components/ui/textarea.tsx",
+      "original_sha256": "82601c91ffc6c727d924162c78d7cb853114bcced4e2eb922a68ca12d4239c0f",
+      "aura_sha256": "82601c91ffc6c727d924162c78d7cb853114bcced4e2eb922a68ca12d4239c0f",
+      "status": "preserved"
+    },
+    {
+      "path": "lib/admin-sections.ts",
+      "original_sha256": "d69f97a840b65d708c6e3d95ea3f1cfac815881ad4180a90b16b775c1126fe97",
+      "aura_sha256": "d69f97a840b65d708c6e3d95ea3f1cfac815881ad4180a90b16b775c1126fe97",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "lib/aura-intake.ts",
+      "original_sha256": null,
+      "aura_sha256": "1c59f766ad94d7d2bfad3d9a6f1196641d5b49e10ee76ff71ddc4cfeb0b75cdf",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "lib/auth.ts",
+      "original_sha256": "845b5d9ea51e817c35acb3a97f13b0ebeeb5acb161db26fc5dd750f845cdb536",
+      "aura_sha256": "845b5d9ea51e817c35acb3a97f13b0ebeeb5acb161db26fc5dd750f845cdb536",
+      "status": "preserved"
+    },
+    {
+      "path": "lib/concierge.ts",
+      "original_sha256": "7433a71694c86ad61334dc7566b4f79b404643452eb68add596d147a7ba5e474",
+      "aura_sha256": "83abcd723b1cb742505e6f875059fb68df4fe1055391ee5c1aa07df2bd79bf22",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "lib/data.ts",
+      "original_sha256": "9a2bc61293b36251eafb1110cf7de5da28bbc57a0e7b886605a27d3c74a59af9",
+      "aura_sha256": "9a2bc61293b36251eafb1110cf7de5da28bbc57a0e7b886605a27d3c74a59af9",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "lib/demo-content.ts",
+      "original_sha256": "bba4cbdacc91af5302b79a18506b07188663d0a3ab69eb0a627588c0bf89f296",
+      "aura_sha256": "bba4cbdacc91af5302b79a18506b07188663d0a3ab69eb0a627588c0bf89f296",
+      "status": "preserved"
+    },
+    {
+      "path": "lib/email.ts",
+      "original_sha256": "c1f8bcaa7f01ec6c7120ff69c815f5864bb09d83dd94b05ad1b06835d0e8f6fc",
+      "aura_sha256": "c1f8bcaa7f01ec6c7120ff69c815f5864bb09d83dd94b05ad1b06835d0e8f6fc",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "lib/format.ts",
+      "original_sha256": "eb389642e0c336c504abc16283fa7f5377387e433f89870034e62c39edfc2574",
+      "aura_sha256": "eb389642e0c336c504abc16283fa7f5377387e433f89870034e62c39edfc2574",
+      "status": "preserved"
+    },
+    {
+      "path": "lib/integrations.ts",
+      "original_sha256": "e1a8df41f28461f200c91d60fa791ff0f260bb47cc38c090bee82cbe7b61b30b",
+      "aura_sha256": "e1a8df41f28461f200c91d60fa791ff0f260bb47cc38c090bee82cbe7b61b30b",
+      "status": "preserved"
+    },
+    {
+      "path": "lib/site.ts",
+      "original_sha256": "6982baf4981c488b69ad6814b79bc845639b1ec8e91e91c1def047f619ea4a6f",
+      "aura_sha256": "6982baf4981c488b69ad6814b79bc845639b1ec8e91e91c1def047f619ea4a6f",
+      "status": "preserved"
+    },
+    {
+      "path": "lib/stripe.ts",
+      "original_sha256": "66c27ac8573f62646c894229c21f70f031222419986f1429caa5c36c67f6fa98",
+      "aura_sha256": "66c27ac8573f62646c894229c21f70f031222419986f1429caa5c36c67f6fa98",
+      "status": "preserved"
+    },
+    {
+      "path": "lib/supabase/server.ts",
+      "original_sha256": "ad3a7ef91bab1c3e3872ff6bcf0cfb0042986e22f20d50fb963cfff066df3d6e",
+      "aura_sha256": "ad3a7ef91bab1c3e3872ff6bcf0cfb0042986e22f20d50fb963cfff066df3d6e",
+      "status": "preserved"
+    },
+    {
+      "path": "lib/teepee-admin.ts",
+      "original_sha256": "071861337213019bb332bbeceb2c97eb555f025f24ef89875e7d335bd502cfc3",
+      "aura_sha256": "071861337213019bb332bbeceb2c97eb555f025f24ef89875e7d335bd502cfc3",
+      "status": "preserved"
+    },
+    {
+      "path": "lib/teepee.ts",
+      "original_sha256": "b3c2d7e101f9cc76c80d3805abc63a96cc6eecf823c3e18d79b935aff19ac2d6",
+      "aura_sha256": "b3c2d7e101f9cc76c80d3805abc63a96cc6eecf823c3e18d79b935aff19ac2d6",
+      "status": "preserved"
+    },
+    {
+      "path": "lib/types.ts",
+      "original_sha256": "d309ea443d1e47a64f74e88af10cf990d639a94506d2b6d09a5b2755ca9c3bd1",
+      "aura_sha256": "d309ea443d1e47a64f74e88af10cf990d639a94506d2b6d09a5b2755ca9c3bd1",
+      "status": "preserved"
+    },
+    {
+      "path": "lib/utils.ts",
+      "original_sha256": "e46429536f43f5910f5b2b0c50bb2769b510a4558bb4b5d20a3b0a9091dbf7c3",
+      "aura_sha256": "e46429536f43f5910f5b2b0c50bb2769b510a4558bb4b5d20a3b0a9091dbf7c3",
+      "status": "preserved"
+    },
+    {
+      "path": "lib/validation.ts",
+      "original_sha256": "d2fe1afe963d1e2fb0b1fb9527a380e6313a616cc8b12a85af653fec58e3aa89",
+      "aura_sha256": "d2fe1afe963d1e2fb0b1fb9527a380e6313a616cc8b12a85af653fec58e3aa89",
+      "status": "preserved"
+    },
+    {
+      "path": "next-env.d.ts",
+      "original_sha256": "0f70629890b72a0a82e91972cc032c04b658b26c265373cb711cf576bfbf8fcc",
+      "aura_sha256": null,
+      "status": "generated_by_nextjs"
+    },
+    {
+      "path": "next.config.mjs",
+      "original_sha256": "5f84955982a738b2bbc54ba7862e41f3fe770da4e64e40b336bae497e0f4c0f2",
+      "aura_sha256": "5f84955982a738b2bbc54ba7862e41f3fe770da4e64e40b336bae497e0f4c0f2",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "package.json",
+      "original_sha256": "16c61ef485515bd964d58b946b9f20c811e484c4b7a2cad92a8c5060f64e9796",
+      "aura_sha256": "16c61ef485515bd964d58b946b9f20c811e484c4b7a2cad92a8c5060f64e9796",
+      "status": "preserved"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "original_sha256": "c8c6446453eaa69d84244ef0cf53e742f39b0e688a21b0a5a707b0f17b868f73",
+      "aura_sha256": "c8c6446453eaa69d84244ef0cf53e742f39b0e688a21b0a5a707b0f17b868f73",
+      "status": "preserved"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "original_sha256": "4a22f988a70a4c4ff26c2dd604f2c02eb97ee1775124f350a8188f037d1f8187",
+      "aura_sha256": "4a22f988a70a4c4ff26c2dd604f2c02eb97ee1775124f350a8188f037d1f8187",
+      "status": "preserved"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "original_sha256": "54b5708e687b8c9ecc8dbeebf29801dbec1213f890c5e018d7ca9c1541a6f7e3",
+      "aura_sha256": "54b5708e687b8c9ecc8dbeebf29801dbec1213f890c5e018d7ca9c1541a6f7e3",
+      "status": "preserved"
+    },
+    {
+      "path": "public/icon-192.png",
+      "original_sha256": "c97ed38a90d7035f11050e3b41f3fcea08368f47b53d09632561323db021dbbe",
+      "aura_sha256": "c97ed38a90d7035f11050e3b41f3fcea08368f47b53d09632561323db021dbbe",
+      "status": "preserved"
+    },
+    {
+      "path": "public/icon-512.png",
+      "original_sha256": "119d467e9f7fc97e3bf1e38af129858619857a71b89735d09ac1be9843ebb133",
+      "aura_sha256": "119d467e9f7fc97e3bf1e38af129858619857a71b89735d09ac1be9843ebb133",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/gallery-hay.png",
+      "original_sha256": "d3942b8c73d3c675237feeca792f09799fbebe34de46a76a28c50667b504c5e1",
+      "aura_sha256": "d3942b8c73d3c675237feeca792f09799fbebe34de46a76a28c50667b504c5e1",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/gallery-tack.png",
+      "original_sha256": "ca20cd37d48cba34ad5d54e1136e6e30d5e78e79749118fe942135a67ad27197",
+      "aura_sha256": "ca20cd37d48cba34ad5d54e1136e6e30d5e78e79749118fe942135a67ad27197",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/hero-ranch.png",
+      "original_sha256": "b08a83358ce5fb2b3469b04e0d3de7f6fdb0da4f5551995b6d0f78135f2d3592",
+      "aura_sha256": "b08a83358ce5fb2b3469b04e0d3de7f6fdb0da4f5551995b6d0f78135f2d3592",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/horseback.png",
+      "original_sha256": "887a80e31f58de8d9987756245813ecbbd8541ca55be34414fb56ffe68c4fe15",
+      "aura_sha256": "887a80e31f58de8d9987756245813ecbbd8541ca55be34414fb56ffe68c4fe15",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/logo-light.png",
+      "original_sha256": "a4e85b691fd5e9516d22b87ff558d553d3bc1dba6b9d4fa108459624b5536e07",
+      "aura_sha256": "a4e85b691fd5e9516d22b87ff558d553d3bc1dba6b9d4fa108459624b5536e07",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/logo.png",
+      "original_sha256": "fdb699fde6e18b186a66d53eab8670152991bd7e9c8cb2bc52369f9ed98d45ae",
+      "aura_sha256": "fdb699fde6e18b186a66d53eab8670152991bd7e9c8cb2bc52369f9ed98d45ae",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/meat-share.png",
+      "original_sha256": "0177c88a8c1e9938951b1ec044f709bb96b84408b0d0455c984c3d9e9c0a4cd1",
+      "aura_sha256": "0177c88a8c1e9938951b1ec044f709bb96b84408b0d0455c984c3d9e9c0a4cd1",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/pasture.png",
+      "original_sha256": "1e899390fccd25bda099757b44cd3c5aa0f10ceedb2b5304973326725468fb9e",
+      "aura_sha256": "1e899390fccd25bda099757b44cd3c5aa0f10ceedb2b5304973326725468fb9e",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/ranch-tour.png",
+      "original_sha256": "56e682f8f74f524e8befcfe996b6d46669d1dbf26d903b2f3adb4635924f8aa3",
+      "aura_sha256": "56e682f8f74f524e8befcfe996b6d46669d1dbf26d903b2f3adb4635924f8aa3",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/seasonal.png",
+      "original_sha256": "ff8e41c982990ea0f3a9bd3e87bc7905a5559fdffeab164fd2189e510162f871",
+      "aura_sha256": "ff8e41c982990ea0f3a9bd3e87bc7905a5559fdffeab164fd2189e510162f871",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/teepee-interior.png",
+      "original_sha256": "abd45d117b549529210a28fd275f085a1a2e47c780b81cb1dfeb5e18dee6f09c",
+      "aura_sha256": "abd45d117b549529210a28fd275f085a1a2e47c780b81cb1dfeb5e18dee6f09c",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/teepee-morning.png",
+      "original_sha256": "f5b0407d57cda197aa509ab7aa90108093b60170afc607ef14a9fad817df7f98",
+      "aura_sha256": "f5b0407d57cda197aa509ab7aa90108093b60170afc607ef14a9fad817df7f98",
+      "status": "preserved"
+    },
+    {
+      "path": "public/images/teepee-pond-night.jpg",
+      "original_sha256": "fe13ab4736c531117f08828cfea1a657314a4f5ac72bc2d857d8a70f71ba22d6",
+      "aura_sha256": "fe13ab4736c531117f08828cfea1a657314a4f5ac72bc2d857d8a70f71ba22d6",
+      "status": "preserved"
+    },
+    {
+      "path": "public/placeholder-logo.svg",
+      "original_sha256": "19a9e968f4656d52a4c249b4056117ad109370ba9da51cdc630ddded74cec73b",
+      "aura_sha256": "19a9e968f4656d52a4c249b4056117ad109370ba9da51cdc630ddded74cec73b",
+      "status": "preserved"
+    },
+    {
+      "path": "public/placeholder-user.jpg",
+      "original_sha256": "22be067d748175598a5e00123902f5c8332dd7f101de03dfb92ec08d85bb5e53",
+      "aura_sha256": "22be067d748175598a5e00123902f5c8332dd7f101de03dfb92ec08d85bb5e53",
+      "status": "preserved"
+    },
+    {
+      "path": "public/placeholder.jpg",
+      "original_sha256": "14be0c7aa11cca1e78f0966176b286a6d36d00ec64be027775dfeb33d8e2dfdf",
+      "aura_sha256": "14be0c7aa11cca1e78f0966176b286a6d36d00ec64be027775dfeb33d8e2dfdf",
+      "status": "preserved"
+    },
+    {
+      "path": "public/placeholder.svg",
+      "original_sha256": "64badf7aabda0b9630b87020ffb6095cb858ccbcf66b355c2aa08b1063954d3b",
+      "aura_sha256": "64badf7aabda0b9630b87020ffb6095cb858ccbcf66b355c2aa08b1063954d3b",
+      "status": "preserved"
+    },
+    {
+      "path": "supabase/migrations/001_init.sql",
+      "original_sha256": "840c4b4ccd74a0bc3787661ed8ff79a3f7ae80f8688f3a85438db9d22906153a",
+      "aura_sha256": "840c4b4ccd74a0bc3787661ed8ff79a3f7ae80f8688f3a85438db9d22906153a",
+      "status": "preserved"
+    },
+    {
+      "path": "supabase/migrations/002_teepee_waitlist.sql",
+      "original_sha256": "1365dd751c81f1f6f29b46ecdf0c5b0e7eab73f5c745da8156981e0ff74dfee3",
+      "aura_sha256": "1365dd751c81f1f6f29b46ecdf0c5b0e7eab73f5c745da8156981e0ff74dfee3",
+      "status": "preserved"
+    },
+    {
+      "path": "tests/aura-intake.test.mjs",
+      "original_sha256": null,
+      "aura_sha256": "1ccece0fc96ad015249baf082cc9815d96f52fbd1447bdec9d5b4265f0572dc5",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "tests/aura-route.test.cjs",
+      "original_sha256": null,
+      "aura_sha256": "bf1332ca8102ddc4102af5f1fd63f7fe12ab4730850539b49e20d338f22784be",
+      "status": "updated_for_requirements"
+    },
+    {
+      "path": "tsconfig.json",
+      "original_sha256": "f2fc3309a966ecb35a51a17b2b7ab03c92d88b7c663ddbed5cb626f597c83277",
+      "aura_sha256": "f2fc3309a966ecb35a51a17b2b7ab03c92d88b7c663ddbed5cb626f597c83277",
+      "status": "preserved"
+    },
+    {
+      "path": "tsconfig.tsbuildinfo",
+      "original_sha256": "f7a67c8f5f8602b80e7e3a87c2990956f0d558f5010c3900ab38dc47f0098bb3",
+      "aura_sha256": null,
+      "status": "excluded_generated_build_cache"
+    }
+  ]
+}
